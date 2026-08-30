@@ -1,12 +1,7 @@
-# Sistema de Gestión Académica - Módulo de Autenticación (FrontEnd 1)
+# Sistema de Gestión Académica - Módulo de Autenticación (FrontEnd I)
 
 ## Descripción
 Este repositorio contiene la implementación del módulo de inicio de sesión para el sistema de gestión de notas y asistencias institucionales. El proyecto simula el proceso de autenticación de un usuario aplicando control de intentos y validación de seguridad mediante JavaScript.
-
-## Integrantes
-* Gustavo Andrés Cadena Méndez
-* Cristian Alejandro Gómez Hincapié
-* Jheferson Estiven Solano Gómez
 
 ## Tecnologías Utilizadas
 * **HTML5:** Estructura base para la integración del script[cite: 5].
@@ -27,3 +22,35 @@ El código desarrollado en `login.js` evidencia el uso de los contenidos fundame
 ## Credenciales de Prueba
 * **Usuario:** alumno
 * **Contraseña:** 1234
+
+=============================== DISEÑO Y MOCKUPS ==========================
+
+
+# 🗡️ Tech Academy - Aplicación Web
+
+Una plataforma web diseñada con una estética medieval tipo RPG 
+---
+
+Link de acceso Figma: [URL](https://www.figma.com/design/H4Pc4n9EyMk4iNu8SWVIIE/Instituci%C3%B3n?node-id=0-1&t=yass3gXKu14E1zXu-1)
+PDF file: [PDF URL](https://github.com/Tavo-bat/primera_fase_proyecto_frontend/blob/main/MockUp.pdf)
+
+## 🛠️ Tecnologías utilizadas
+
+* **Diseño e imágenes:** Figma, Arte de línea RPG
+* **Control de versiones:** Git, GitHub
+
+## ✨ Funcionalidades
+
+- [x] **Página de inicio:** Presentación de programas académicos y llamadas a la acción.
+- [x] **Autenticación:** Formulario de ingreso para usuarios y docentes.
+- [x] **Registro:** Formulario interactivo para nuevos usuarios.
+- [x] **Panel de control:** Vista de cursos activos y metodologías para docentes y estudiantes.
+- [X] **Panel del Docente:** Visualización clara de "Cursos Activos" y "Próxima Clase".
+- [x] **Seguimiento detallado:** Tabla de calificaciones con filtros, estados, NOTAS y ASISTENCIAS (78%, 92%).
+
+## Integrantes
+* Gustavo Andrés Cadena Méndez
+* Cristian Alejandro Gómez Hincapié
+* Jheferson Estiven Solano Gómez
+
+
